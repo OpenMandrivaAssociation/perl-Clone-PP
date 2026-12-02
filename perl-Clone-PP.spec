@@ -2,12 +2,11 @@
 
 Name:		perl-%{upstream_name}
 Version:	1.08
-Release:	2
-
+Release:	3
 Summary:	Recursively copy Perl datatypes
 License:	Artistic/GPL
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}/
+Url:		https://metacpan.org/dist/Clone-PP
 Source0:	https://cpan.metacpan.org/authors/id/N/NE/NEILB/Clone-PP-%{version}.tar.gz
 
 BuildRequires:	make
